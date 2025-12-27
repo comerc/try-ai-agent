@@ -1,0 +1,32 @@
+{
+  "id": "weather-analyzer",
+  "name": "Агент анализа погоды",
+  "description": "ИИ-агент для анализа текущей погоды и предоставления рекомендаций по одежде и активности",
+  "version": "1.0.0",
+  "author": "try-ai-agent",
+  "capabilities": [
+    "weather_analysis",
+    "temperature_advice",
+    "wind_analysis",
+    "activity_recommendations",
+    "comfort_scoring"
+  ],
+  "category": "weather",
+  "entry_point": "weather-agent",
+  "supported_inputs": ["location_coordinates"],
+  "supported_outputs": ["weather_data", "recommendations", "comfort_score"],
+  "display_names": {
+    "temperature": "Температура",
+    "wind": "Ветер",
+    "comfort_score": "Уровень комфорта",
+    "activity_recommendation": "Рекомендация по активности"
+  },
+  "metadata": {
+    "data_source": "open-meteo-api",
+    "supported_locations": ["moscow", "custom"],
+    "features": {
+      "real_time": true,
+      "forecast": false
+    }
+  }
+}
